@@ -39,3 +39,4 @@ Every morning, check about 12 places (oldest check first, plus holidays and even
 - Pages with few facts are hidden from Google (`noindex`) until facts are added.
 - The list covers the Chicago area, not all of Illinois.
 - A company named Bucket Listers has a similar Chicago brand. Get trademark advice before spending money on the name.
+- Netlify credits: the free plan has 300 a month and each production publish uses 15. At zero, all sites in the account pause. Put [skip netlify] in commit messages that should not publish.
