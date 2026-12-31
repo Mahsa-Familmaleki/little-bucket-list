@@ -18,12 +18,12 @@ For Claude (or any helper) continuing this project. Last updated Dec 31, 2026.
 
 ## Status
 1. DONE: website, page for each place, SEO, AI-assistant files, privacy note, checks.
-2. DONE: GitHub account Mahsa-Familmaleki, private repository `little-bucket-list` (only a README inside).
+2. DONE: GitHub account Mahsa-Familmaleki, repository `little-bucket-list` (only a README inside).
 3. DONE: GitHub connected to Claude (Dec 31, 2026).
 4. DONE: project files are in the repository.
-5. PARTLY: the site is live at https://littlebucketlist.netlify.app (Netlify site `littlebucketlist`, uploaded by hand). NOT DONE: link that same site to this repository (publish folder `web`, no build command).
+5. DONE: Netlify site `littlebucketlist` is linked to this repository. `netlify.toml` publishes `web`. The repository is public (free Netlify blocked Claude's pushes while it was private).
 6. NOT DONE: Google Search Console and the sitemap.
-7. PARTLY: scheduled task "Little Bucket List daily check" runs at 5:37 AM Chicago time. Netlify publishes its changes only after step 5.
+7. PARTLY: scheduled task "Little Bucket List daily check" runs at 5:37 AM Chicago time.
 
 ## Daily update plan
 Every morning, check about 12 places (oldest check first, plus holidays and events) on each venue's own website.
