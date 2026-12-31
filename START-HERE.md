@@ -22,7 +22,7 @@ For Claude (or any helper) continuing this project. Last updated Dec 31, 2026.
 3. DONE: GitHub connected to Claude (Dec 31, 2026).
 4. DONE: project files are in the repository.
 5. DONE: Netlify site `littlebucketlist` is linked to this repository. `netlify.toml` publishes `web`. The repository is public (free Netlify blocked Claude's pushes while it was private).
-6. NOT DONE: Google Search Console and the sitemap.
+6. DONE: Google Search Console verified (tag in `site/index.html`) and `sitemap.xml` submitted (Dec 31, 2026).
 7. PARTLY: scheduled task "Little Bucket List daily check" runs at 5:37 AM Chicago time.
 
 ## Daily update plan
