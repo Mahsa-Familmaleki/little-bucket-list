@@ -1,0 +1,119 @@
+# Little Bucket List
+
+> A free guide to 100 places and 4 events for families with young children in the Chicago area of Illinois. Last checked December 31, 2026. Prices are for one child and two adults unless stated. Missing facts are marked, never guessed.
+
+## Lists
+
+- [Indoor play spaces](https://littlebucketlist.netlify.app/indoor-play-spaces/)
+- [Museums and experiences for kids](https://littlebucketlist.netlify.app/museums-for-kids/)
+- [Family restaurants kids love](https://littlebucketlist.netlify.app/family-restaurants/)
+- [Zoos, farms and animals](https://littlebucketlist.netlify.app/zoos-and-farms/)
+- [Gardens and nature](https://littlebucketlist.netlify.app/gardens-and-nature/)
+- [Family entertainment](https://littlebucketlist.netlify.app/family-entertainment/)
+- [Free things to do](https://littlebucketlist.netlify.app/free-things-to-do-with-kids/)
+- [Birthday party places](https://littlebucketlist.netlify.app/birthday-party-places/)
+- [Events](https://littlebucketlist.netlify.app/events/)
+- [How we check facts](https://littlebucketlist.netlify.app/about/)
+
+## Places
+
+- [Astro Fun World](https://littlebucketlist.netlify.app/places/astro-fun-world-aurora/): Astro Fun World is a family entertainment spot in Aurora, Illinois.
+- [Ball Factory Mount Prospect](https://littlebucketlist.netlify.app/places/ball-factory-mount-prospect-mt-prospect/): Ball Factory Mount Prospect is an indoor play space in Mt Prospect, Illinois.
+- [Ball Factory Playground](https://littlebucketlist.netlify.app/places/ball-factory-playground-naperville/): Ball Factory Playground is an indoor play space in Naperville, Illinois.
+- [Bee Happy Hive](https://littlebucketlist.netlify.app/places/bee-happy-hive-bolingbrook/): Bee Happy Hive is an indoor play space in Bolingbrook, Illinois. It is listed for ages 1 to 5.
+- [Bloom & Play Cafe](https://littlebucketlist.netlify.app/places/bloom-and-play-cafe-schaumburg/): Bloom & Play Cafe is an indoor play space in Schaumburg, Illinois.
+- [Cubhouse Indoor Playground](https://littlebucketlist.netlify.app/places/cubhouse-indoor-playground-oak-park/): Cubhouse Indoor Playground is an indoor play space in Oak Park, Illinois. It is listed for 8 months to 5 years. The price is $13 for one child and two adults.
+- [Exploritorium](https://littlebucketlist.netlify.app/places/exploritorium-skokie/): Exploritorium is an indoor play space in Skokie, Illinois. The price is $24 for one child and two adults.
+- [Fit City Kids](https://littlebucketlist.netlify.app/places/fit-city-kids-chicago/): Fit City Kids is an indoor play space in Chicago, Illinois. The price is $20 per child.
+- [Funlandia Kid Cafe](https://littlebucketlist.netlify.app/places/funlandia-kid-cafe-palatine/): Funlandia Kid Cafe is an indoor play space in Palatine, Illinois.
+- [Hyper Kidz Bolingbrook](https://littlebucketlist.netlify.app/places/hyper-kidz-bolingbrook/): Hyper Kidz Bolingbrook is an indoor play space in Bolingbrook, Illinois. It is listed for ages 0 to 13. The price is $14.99 to $19.99 for one child and two adults.
+- [Hyper Kidz Niles](https://littlebucketlist.netlify.app/places/hyper-kidz-niles/): Hyper Kidz Niles is an indoor play space in Niles, Illinois. It is listed for ages 0 to 13. The price is $14.99 to $19.99 for one child and two adults.
+- [Hyper Kidz Wheaton](https://littlebucketlist.netlify.app/places/hyper-kidz-wheaton/): Hyper Kidz Wheaton is an indoor play space in Wheaton, Illinois. It is listed for ages 0 to 13. The price is $14.99 to $19.99 for one child and two adults.
+- [Itsy Bitsy](https://littlebucketlist.netlify.app/places/itsy-bitsy-chicago/): Itsy Bitsy is an indoor play space in Chicago, Illinois.
+- [Journey Playroom Chicago](https://littlebucketlist.netlify.app/places/journey-playroom-chicago/): Journey Playroom Chicago is an indoor play space in Chicago, Illinois. The price is $12 per child.
+- [Kenzie’s Playhouse](https://littlebucketlist.netlify.app/places/kenzies-playhouse-orland-park/): Kenzie’s Playhouse is an indoor play space in Orland Park, Illinois.
+- [Kid's World & Cafe](https://littlebucketlist.netlify.app/places/kids-world-and-cafe-algonquin/): Kid's World & Cafe is an indoor play space in Algonquin, Illinois.
+- [Kiddy Club Playground & Sandbox](https://littlebucketlist.netlify.app/places/kiddy-club-playground-and-sandbox-aurora/): Kiddy Club Playground & Sandbox is an indoor play space in Aurora, Illinois. It is listed for ages 1 to 7. The price is $14 to $16 per child.
+- [Kids Empire](https://littlebucketlist.netlify.app/places/kids-empire-north-riverside/): Kids Empire is an indoor play space in North Riverside, Illinois. It is listed for ages 1 to 12.
+- [Kids Empire Algonquin](https://littlebucketlist.netlify.app/places/kids-empire-algonquin/): Kids Empire Algonquin is an indoor play space in Algonquin, Illinois. It is listed for ages 1 to 12. The price is $22.90 for one child and two adults.
+- [Kids Empire Bolingbrook](https://littlebucketlist.netlify.app/places/kids-empire-bolingbrook/): Kids Empire Bolingbrook is an indoor play space in Bolingbrook, Illinois. It is listed for ages 1 to 12.
+- [Kids Empire Deerfield](https://littlebucketlist.netlify.app/places/kids-empire-deerfield/): Kids Empire Deerfield is an indoor play space in Deerfield, Illinois. It is listed for ages 1 to 12. The price is $22.90 for one child and two adults.
+- [Kids Empire Evanston](https://littlebucketlist.netlify.app/places/kids-empire-evanston/): Kids Empire Evanston is an indoor play space in Evanston, Illinois. It is listed for ages 1 to 12. The price is $22.90 for one child and two adults.
+- [Kids Empire Palatine](https://littlebucketlist.netlify.app/places/kids-empire-palatine/): Kids Empire Palatine is an indoor play space in Palatine, Illinois. It is listed for ages 1 to 12.
+- [Kids Empire Villa Park](https://littlebucketlist.netlify.app/places/kids-empire-villa-park/): Kids Empire Villa Park is an indoor play space in Villa Park, Illinois. It is listed for ages 1 to 12. The price is $22.90 for one child and two adults.
+- [Kids Empire West Chicago](https://littlebucketlist.netlify.app/places/kids-empire-west-chicago/): Kids Empire West Chicago is an indoor play space in West Chicago, Illinois. It is listed for ages 1 to 12. The price is $22.90 for one child and two adults.
+- [Kids Play Hive](https://littlebucketlist.netlify.app/places/kids-play-hive-des-plaines/): Kids Play Hive is an indoor play space in Des Plaines, Illinois.
+- [Kidventure World](https://littlebucketlist.netlify.app/places/kidventure-world-romeoville/): Kidventure World is an indoor play space in Romeoville, Illinois. It is listed for 6 months to 8 years.
+- [Kinder Corner Indoor Playground](https://littlebucketlist.netlify.app/places/kinder-corner-indoor-playground-westmont/): Kinder Corner Indoor Playground is an indoor play space in Westmont, Illinois.
+- [Launch Family Entertainment](https://littlebucketlist.netlify.app/places/launch-family-entertainment-gurnee/): Launch Family Entertainment is a family entertainment spot in Gurnee, Illinois.
+- [Little Legends Indoor Playground](https://littlebucketlist.netlify.app/places/little-legends-indoor-playground-darien/): Little Legends Indoor Playground is an indoor play space in Darien, Illinois.
+- [M&M Playland Cafe](https://littlebucketlist.netlify.app/places/mandm-playland-cafe-schaumburg/): M&M Playland Cafe is an indoor play space in Schaumburg, Illinois.
+- [Marshmallow play](https://littlebucketlist.netlify.app/places/marshmallow-play-elmhurst/): Marshmallow play is an indoor play space in Elmhurst, Illinois. It is listed for ages 0 to 6. The price is $15 for one child and two adults.
+- [Millie's Playland](https://littlebucketlist.netlify.app/places/millies-playland-crystal-lake/): Millie's Playland is an indoor play space in Crystal Lake, Illinois.
+- [PEPPA PIG World of Play Chicago](https://littlebucketlist.netlify.app/places/peppa-pig-world-of-play-chicago-schaumburg/): PEPPA PIG World of Play Chicago is an indoor play space in Schaumburg, Illinois. It is listed for ages 1 to 8.
+- [Playroom Cafe](https://littlebucketlist.netlify.app/places/playroom-cafe-mt-prospect/): Playroom Cafe is an indoor play space in Mt Prospect, Illinois. It is listed for 8 months and up. The price is $17 for one child and two adults.
+- [Playroom Cafe Hoffman Estates](https://littlebucketlist.netlify.app/places/playroom-cafe-hoffman-estates/): Playroom Cafe Hoffman Estates is an indoor play space in Hoffman Estates, Illinois.
+- [The Fun Playce](https://littlebucketlist.netlify.app/places/the-fun-playce-naperville/): The Fun Playce is an indoor play space in Naperville, Illinois.
+- [Wonder-Time Play Lounge](https://littlebucketlist.netlify.app/places/wonder-time-play-lounge-orland-park/): Wonder-Time Play Lounge is an indoor play space in Orland Park, Illinois.
+- [WonderPlay and Coffee](https://littlebucketlist.netlify.app/places/wonderplay-and-coffee-chicago/): WonderPlay and Coffee is an indoor play space in Chicago, Illinois. It is listed for ages 1 to 15. The price is $22 for one child and two adults.
+- [YOYO's Wonderland](https://littlebucketlist.netlify.app/places/yoyos-wonderland-orland-park/): YOYO's Wonderland is an indoor play space in Orland Park, Illinois. It is listed for ages 1 to 13.
+- [Yu Kids Woodfield Mall](https://littlebucketlist.netlify.app/places/yu-kids-woodfield-mall-schaumburg/): Yu Kids Woodfield Mall is an indoor play space in Schaumburg, Illinois.
+- [CAMP, A Family Experience Store](https://littlebucketlist.netlify.app/places/camp-a-family-experience-store-chicago/): CAMP, A Family Experience Store is a museum or experience in Chicago, Illinois.
+- [Chicago Children's Museum](https://littlebucketlist.netlify.app/places/chicago-childrens-museum/): Chicago Children's Museum is a museum or experience in Chicago, Illinois. The price is $63 for one child and two adults.
+- [Children's Museum in Oak Lawn](https://littlebucketlist.netlify.app/places/childrens-museum-in-oak-lawn/): Children's Museum in Oak Lawn is a museum or experience in Oak Lawn, Illinois.
+- [Color Factory Chicago](https://littlebucketlist.netlify.app/places/color-factory-chicago/): Color Factory Chicago is a museum or experience in Chicago, Illinois.
+- [DuPage Children's Museum](https://littlebucketlist.netlify.app/places/dupage-childrens-museum-naperville/): DuPage Children's Museum is a museum or experience in Naperville, Illinois. The price is $66 for one child and two adults.
+- [Field Museum](https://littlebucketlist.netlify.app/places/field-museum-chicago/): Field Museum is a museum or experience in Chicago, Illinois.
+- [Griffin Museum of Science and Industry](https://littlebucketlist.netlify.app/places/griffin-museum-of-science-and-industry-chicago/): Griffin Museum of Science and Industry is a museum or experience in Chicago, Illinois.
+- [Kohl Children's Museum](https://littlebucketlist.netlify.app/places/kohl-childrens-museum-glenview/): Kohl Children's Museum is a museum or experience in Glenview, Illinois. It is listed for ages 1 to 16. The price is $60 for one child and two adults.
+- [Museum of Illusions Chicago](https://littlebucketlist.netlify.app/places/museum-of-illusions-chicago/): Museum of Illusions Chicago is a museum or experience in Chicago, Illinois.
+- [Peggy Notebaert Nature Museum](https://littlebucketlist.netlify.app/places/peggy-notebaert-nature-museum-chicago/): Peggy Notebaert Nature Museum is a museum or experience in Chicago, Illinois.
+- [Play Street Museum - South Loop](https://littlebucketlist.netlify.app/places/play-street-museum-south-loop-chicago/): Play Street Museum - South Loop is a museum or experience in Chicago, Illinois. It is listed for ages 1 to 8. The price is $22 per child.
+- [Sloomoo Institute - Chicago](https://littlebucketlist.netlify.app/places/sloomoo-institute-chicago/): Sloomoo Institute - Chicago is a museum or experience in Chicago, Illinois.
+- [Wonder Works Children's Museum](https://littlebucketlist.netlify.app/places/wonder-works-childrens-museum-oak-park/): Wonder Works Children's Museum is a museum or experience in Oak Park, Illinois. The price is $45 for one child and two adults.
+- [2Toots Train Whistle Grill](https://littlebucketlist.netlify.app/places/2toots-train-whistle-grill-glen-ellyn/): 2Toots Train Whistle Grill is a family restaurant in Glen Ellyn, Illinois.
+- [2Toots Train Whistle Grill](https://littlebucketlist.netlify.app/places/2toots-train-whistle-grill-bartlett/): 2Toots Train Whistle Grill is a family restaurant in Bartlett, Illinois.
+- [Barone’s Pizza of Glen Ellyn](https://littlebucketlist.netlify.app/places/barones-pizza-of-glen-ellyn/): Barone’s Pizza of Glen Ellyn is a family restaurant in Glen Ellyn, Illinois.
+- [Bunny Hutch Restaurant & Amusement center](https://littlebucketlist.netlify.app/places/bunny-hutch-restaurant-and-amusement-center-lincolnwood/): Bunny Hutch Restaurant & Amusement center is a family restaurant in Lincolnwood, Illinois.
+- [Chessie's Restaurant](https://littlebucketlist.netlify.app/places/chessies-restaurant-barrington/): Chessie's Restaurant is a family restaurant in Barrington, Illinois.
+- [Chuck E. Cheese](https://littlebucketlist.netlify.app/places/chuck-e-cheese-skokie/): Chuck E. Cheese is a family restaurant in Skokie, Illinois.
+- [Chuck E. Cheese](https://littlebucketlist.netlify.app/places/chuck-e-cheese-chicago/): Chuck E. Cheese is a family restaurant in Chicago, Illinois.
+- [Chuck E. Cheese](https://littlebucketlist.netlify.app/places/chuck-e-cheese-villa-park/): Chuck E. Cheese is a family restaurant in Villa Park, Illinois.
+- [Chuck E. Cheese](https://littlebucketlist.netlify.app/places/chuck-e-cheese-naperville/): Chuck E. Cheese is a family restaurant in Naperville, Illinois.
+- [Chuck E. Cheese](https://littlebucketlist.netlify.app/places/chuck-e-cheese-gurnee/): Chuck E. Cheese is a family restaurant in Gurnee, Illinois.
+- [Chuck E. Cheese](https://littlebucketlist.netlify.app/places/chuck-e-cheese-batavia/): Chuck E. Cheese is a family restaurant in Batavia, Illinois.
+- [Chuck E. Cheese](https://littlebucketlist.netlify.app/places/chuck-e-cheese-arlington-heights/): Chuck E. Cheese is a family restaurant in Arlington Heights, Illinois.
+- [Chuck E. Cheese](https://littlebucketlist.netlify.app/places/chuck-e-cheese-tinley-park/): Chuck E. Cheese is a family restaurant in Tinley Park, Illinois.
+- [Cookie Dough Creations](https://littlebucketlist.netlify.app/places/cookie-dough-creations-naperville/): Cookie Dough Creations is a family restaurant in Naperville, Illinois.
+- [JoJo's Shake Bar - Naperville](https://littlebucketlist.netlify.app/places/jojos-shake-bar-naperville/): JoJo's Shake Bar - Naperville is a family restaurant in Naperville, Illinois.
+- [The Choo Choo](https://littlebucketlist.netlify.app/places/the-choo-choo-des-plaines/): The Choo Choo is a family restaurant in Des Plaines, Illinois.
+- [The Junction Diner - The Train Restaurant](https://littlebucketlist.netlify.app/places/the-junction-diner-the-train-restaurant-forest-park/): The Junction Diner - The Train Restaurant is a family restaurant in Forest Park, Illinois.
+- [The StopAlong](https://littlebucketlist.netlify.app/places/the-stopalong-chicago/): The StopAlong is a family restaurant in Chicago, Illinois.
+- [Brookfield Zoo Chicago](https://littlebucketlist.netlify.app/places/brookfield-zoo-chicago/): Brookfield Zoo Chicago is a place to see animals in Brookfield, Illinois.
+- [Cosley Zoo](https://littlebucketlist.netlify.app/places/cosley-zoo-wheaton/): Cosley Zoo is a place to see animals in Wheaton, Illinois.
+- [Elawa Farm Foundation](https://littlebucketlist.netlify.app/places/elawa-farm-foundation-lake-forest/): Elawa Farm Foundation is a place to see animals in Lake Forest, Illinois.
+- [Fischer Farm](https://littlebucketlist.netlify.app/places/fischer-farm-bensenville/): Fischer Farm is a garden or nature spot in Bensenville, Illinois.
+- [Historic Wagner Farm](https://littlebucketlist.netlify.app/places/historic-wagner-farm-glenview/): Historic Wagner Farm is a place to see animals in Glenview, Illinois.
+- [Kline Creek Farm (living history museum)](https://littlebucketlist.netlify.app/places/kline-creek-farm-living-history-museum-west-chicago/): Kline Creek Farm (living history museum) is a place to see animals in West Chicago, Illinois. The price is $15 suggested for one child and two adults.
+- [Kroll's Fall Harvest Farm & Christmas Trees](https://littlebucketlist.netlify.app/places/krolls-fall-harvest-farm-and-christmas-trees-waukegan/): Kroll's Fall Harvest Farm & Christmas Trees is a place to see animals in Waukegan, Illinois.
+- [Lambs Farm](https://littlebucketlist.netlify.app/places/lambs-farm-libertyville/): Lambs Farm is a place to see animals in Libertyville, Illinois.
+- [Lincoln Park Zoo](https://littlebucketlist.netlify.app/places/lincoln-park-zoo-chicago/): Lincoln Park Zoo is a place to see animals in Chicago, Illinois. Free entry.
+- [Randall Oaks Zoo](https://littlebucketlist.netlify.app/places/randall-oaks-zoo-west-dundee/): Randall Oaks Zoo is a place to see animals in West Dundee, Illinois. The price is $14.25 for one child and two adults.
+- [Shedd Aquarium](https://littlebucketlist.netlify.app/places/shedd-aquarium-chicago/): Shedd Aquarium is a place to see animals in Chicago, Illinois.
+- [Sonny Acres Farm](https://littlebucketlist.netlify.app/places/sonny-acres-farm-west-chicago/): Sonny Acres Farm is a place to see animals in West Chicago, Illinois.
+- [Cantigny Park](https://littlebucketlist.netlify.app/places/cantigny-park-wheaton/): Cantigny Park is a garden or nature spot in Wheaton, Illinois.
+- [Chicago Botanic Garden](https://littlebucketlist.netlify.app/places/chicago-botanic-garden-glencoe/): Chicago Botanic Garden is a garden or nature spot in Glencoe, Illinois.
+- [Garfield Park Conservatory](https://littlebucketlist.netlify.app/places/garfield-park-conservatory-chicago/): Garfield Park Conservatory is a garden or nature spot in Chicago, Illinois. Free for Chicago residents.
+- [Lincoln Park Conservatory](https://littlebucketlist.netlify.app/places/lincoln-park-conservatory-chicago/): Lincoln Park Conservatory is a garden or nature spot in Chicago, Illinois. Free entry.
+- [Oak Park Conservatory](https://littlebucketlist.netlify.app/places/oak-park-conservatory/): Oak Park Conservatory is a garden or nature spot in Oak Park, Illinois. Free entry.
+- [The Grove](https://littlebucketlist.netlify.app/places/the-grove-glenview/): The Grove is a garden or nature spot in Glenview, Illinois.
+- [The Morton Arboretum](https://littlebucketlist.netlify.app/places/the-morton-arboretum-lisle/): The Morton Arboretum is a garden or nature spot in Lisle, Illinois.
+- [Enchanted Castle Family Entertainment Center](https://littlebucketlist.netlify.app/places/enchanted-castle-family-entertainment-center-lombard/): Enchanted Castle Family Entertainment Center is a family entertainment spot in Lombard, Illinois.
+- [Enterrium](https://littlebucketlist.netlify.app/places/enterrium-schaumburg/): Enterrium is a family entertainment spot in Schaumburg, Illinois.
+- [Funway](https://littlebucketlist.netlify.app/places/funway-batavia/): Funway is a family entertainment spot in Batavia, Illinois.
+- [Great Wolf Lodge Indoor Water Park](https://littlebucketlist.netlify.app/places/great-wolf-lodge-indoor-water-park-gurnee/): Great Wolf Lodge Indoor Water Park is a family entertainment spot in Gurnee, Illinois.
+- [Haunted Trails Family Entertainment Center (Burbank)](https://littlebucketlist.netlify.app/places/haunted-trails-family-entertainment-center-burbank/): Haunted Trails Family Entertainment Center (Burbank) is a family entertainment spot in Burbank, Illinois.
+- [In The Game Hollywood Park](https://littlebucketlist.netlify.app/places/in-the-game-hollywood-park-crestwood/): In The Game Hollywood Park is a family entertainment spot in Crestwood, Illinois.
+- [Kings Dining & Entertainment](https://littlebucketlist.netlify.app/places/kings-dining-and-entertainment-chicago/): Kings Dining & Entertainment is a family entertainment spot in Chicago, Illinois.
+- [Safari Land](https://littlebucketlist.netlify.app/places/safari-land-villa-park/): Safari Land is a family entertainment spot in Villa Park, Illinois. Free entry, rides cost extra.
+- [Space Golf](https://littlebucketlist.netlify.app/places/space-golf-orland-park/): Space Golf is a family entertainment spot in Orland Park, Illinois.
